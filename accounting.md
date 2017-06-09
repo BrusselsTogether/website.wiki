@@ -21,7 +21,7 @@ SELECT g.slug as collective, max(t."createdAt") "lastDonationAt", sum(t."amount"
 FROM "Groups" g 
 LEFT JOIN "Transactions" t ON t."GroupId" = g.id
 LEFT JOIN "Users" u ON t."UserId" = u.id
-WHERE g.slug='brusselstogether' 
+WHERE g.tags @> '{#brusselstogether}' 
 AND t.type='EXPENSE'
 AND t."deletedAt" IS NULL
 AND t."createdAt" >= '2017-05-01'AND t."createdAt" <= '2017-06-01'

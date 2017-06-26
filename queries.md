@@ -11,7 +11,8 @@ WHERE "GroupId" in (
   WHERE ug."UserId"=1635 AND ug.role='HOST'
 ) 
 GROUP BY "GroupId" 
-ORDER BY commission DESC```
+ORDER BY commission DESC
+```
 
 ## Get all donors to the BrusselsTogether Collective
 

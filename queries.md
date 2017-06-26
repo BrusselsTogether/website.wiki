@@ -1,6 +1,6 @@
 # Queries
 
-## Get the total commission from each collective hosted on BrusselsTogether
+Get the total commission from each collective hosted on BrusselsTogether
 
 ```sql
 SELECT MAX(g.slug), SUM("hostFeeInTxnCurrency") / 100 as "commission" 
@@ -14,7 +14,7 @@ GROUP BY "GroupId"
 ORDER BY commission DESC
 ```
 
-## Get all donors to the BrusselsTogether Collective
+Get all donors to the BrusselsTogether Collective
 
 ```sql
 SELECT MAX(u."firstName"), MAX(u."lastName"), sum(t.amount) / 100 as "totalDonations" 
